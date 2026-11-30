@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: argocd-demo
-          image: argocd-demo:v1.0.0
+          image: jadhavpuja7720/argocd-demo:v1.0.0
           ports:
             - containerPort: 3000
           resources:
