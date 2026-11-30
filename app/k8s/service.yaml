@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: argocd-demo
+  labels:
+    app: argocd-demo
+spec:
+  type: ClusterIP
+  selector:
+    app: argocd-demo
+  ports:
+    - port: 3000
+      targetPort: 3000
