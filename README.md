@@ -199,11 +199,12 @@ git push origin main
 kubectl get pods -n default
 ```
 
-Now additional Online Shop pods should be running.
+Now additional argocd-demo pods should be running.**Argocd-demo pods-terminal**. 
 
   ![extra-pods-terminal](images/5.jpeg)
 
-  ![extra-pods-ui](../images/6.jpeg)
+  **Argocd-demo pods-terminal**. 
+  ![extra-pods-ui](images/6.jpeg)
 
   
 #### 2. Scale deployment manually
