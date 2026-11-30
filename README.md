@@ -203,7 +203,7 @@ Now additional argocd-demo pods should be running.**Argocd-demo pods-terminal**.
 
   ![extra-pods-terminal](images/5.jpeg)
 
-  **Argocd-demo pods-terminal**. 
+  **Argocd-demo pods-UI**. 
   ![extra-pods-ui](images/6.jpeg)
 
   
