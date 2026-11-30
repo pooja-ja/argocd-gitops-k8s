@@ -7,7 +7,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com//ArgoCD.git
+    repoURL: https://github.com/pooja-ja/argocd-gitops-k8s.git
     targetRevision: main
     path: app/k8s
 
